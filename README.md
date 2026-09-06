@@ -1,59 +1,77 @@
 # Alexis Perissé
 
-**AI Model Evaluation · STEM Reasoning · Data Science · Python**
+**Data Science · Reproducible Research · AI Evaluation · Educational Analytics**
 
-I evaluate AI-generated responses for accuracy, reasoning quality, instruction following, and technical clarity. I also build reproducible Python workflows for educational analytics, geospatial analysis, and structured data validation.
+Master's candidate in Data Science with a background in Mathematics, Physics, research, and education. I build reproducible data workflows that turn messy institutional or documentary sources into structured, validated, auditable datasets and analytical outputs.
 
-## Featured portfolio
+My current work combines **data quality, statistical analysis, machine learning, geospatial analysis, reproducibility, technical documentation, and privacy-aware publication**. I am open to data analysis, research, AI evaluation, educational analytics, quantitative and interdisciplinary roles.
 
-- **Personal portfolio**
+## Featured data-science project
 
-  https://alexisfilosofia.github.io/
+### [Archivo, datos y memoria escolar](https://github.com/alexisfilosofia/ens2-mariano-acosta-archivo-datos)
 
-- **School Enrollment and Geospatial Analysis**
+Master's final project in Data Science built around historical school records from Buenos Aires (1910–1915).
 
-  Historical school enrollment records transformed into a public-facing educational analytics project with data cleaning, aggregate quantitative analysis, geospatial visualization, sanitized notebooks, automated tests, and reproducible outputs.
+The project demonstrates an end-to-end reproducible workflow for:
 
-  Live: https://alexisfilosofia.github.io/school-enrollment-geospatial-analysis/
+- transforming documentary records into structured analytical data;
+- data validation, quality control, traceability, and versioning;
+- reproducible sampling and independent human audit;
+- evaluation of automated QA rules;
+- statistical sensitivity analysis;
+- quantitative and geospatial analysis;
+- privacy-aware publication of sanitized methods and aggregate outputs.
 
-  Repo: https://github.com/alexisfilosofia/school-enrollment-geospatial-analysis
+The current methodological release documents a **1,438-record corpus**, reproducible sampling verification, QA-screening evaluation, equivalence-rule sensitivity analysis, and folio-dependence sensitivity analysis.
 
-- **AI Response Evaluation Samples**
+**Repository:** https://github.com/alexisfilosofia/ens2-mariano-acosta-archivo-datos  
+**DOI:** https://doi.org/10.5281/zenodo.22134990
 
-  Examples of AI-generated answer evaluation for mathematics, physics, data reasoning, instruction following, rubric-based feedback, and corrected responses.
+## Other selected work
 
-  Page: https://alexisfilosofia.github.io/ai-response-evaluation.html
+### [School Enrollment and Geospatial Analysis](https://github.com/alexisfilosofia/school-enrollment-geospatial-analysis)
 
-- **Educational Analytics Dashboard**
+Historical school enrollment records transformed into a public-facing educational analytics project with data cleaning, aggregate quantitative analysis, geospatial visualization, sanitized notebooks, automated tests, and reproducible outputs.
 
-  Interactive Streamlit demo for privacy-safe educational data cleaning, course-level summaries, visual indicators, and CSV export workflows.
+**Live:** https://alexisfilosofia.github.io/school-enrollment-geospatial-analysis/
 
-  App: https://educational-analytics-dashboard-h7upkza2ggpfqv25u4uskv.streamlit.app/
+### [Educational Analytics Dashboard](https://github.com/alexisfilosofia/educational-analytics-dashboard)
 
-  Repo: https://github.com/alexisfilosofia/educational-analytics-dashboard
+Interactive Streamlit demo for privacy-safe educational data cleaning, course-level summaries, visual indicators, and CSV export workflows.
 
-## Core areas
+**App:** https://educational-analytics-dashboard-h7upkza2ggpfqv25u4uskv.streamlit.app/
 
-- AI model response evaluation
-- STEM reasoning review
-- Physics, mathematics, statistics, and scientific explanation
-- Python data cleaning and validation
-- Educational analytics
-- Geospatial analysis and mapping
-- Notebook-to-report transformation
-- Reproducible research workflows
+### AI Response Evaluation Samples
+
+Examples of evaluation of AI-generated answers in mathematics, physics, data reasoning, instruction following, rubric-based feedback, and corrected responses.
+
+**Page:** https://alexisfilosofia.github.io/ai-response-evaluation.html
+
+## Core capabilities
+
+- Data cleaning, validation, and structured-data transformation
+- Exploratory and statistical analysis
+- Reproducible research workflows and audit trails
+- Machine learning with scikit-learn
+- SQL and relational-data manipulation
+- Geospatial analysis and visualization
+- Privacy-aware data publication
+- AI-assisted research and model-response evaluation
+- Technical documentation and communication for non-technical audiences
 
 ## Technical stack
 
-Python · Pandas · NumPy · Matplotlib · Jupyter · GitHub Pages · HTML · CSS · Data Cleaning · Data Visualization · Geospatial Analysis · Testing
+**Python** · pandas · NumPy · scikit-learn · matplotlib · **SQL** · **R** · Jupyter · Git · GitHub · Data Quality · Statistical Analysis · Machine Learning · Geospatial Analysis · Reproducible Research
 
-## Selected project
+## Academic background
 
-**School Enrollment and Geospatial Analysis**
+- **Master's in Data Science**, Universidad Nacional Arturo Jauretche — final-project stage
+- **Professor of Higher Education in Mathematics**
+- **Professor of Secondary Education in Physics**
+- Undergraduate studies in Philosophy, Universidad de Buenos Aires
+- Previous research experience at Universidad Nacional de La Matanza
 
-A complete portfolio project that converts historical institutional records into a public analytical report with reusable Python modules, sanitized notebooks, synthetic/anonymized sample data, reproducible outputs, GitHub Actions tests, and a GitHub Pages site.
-
-## Contact
+## Portfolio and research profiles
 
 - Portfolio: https://alexisfilosofia.github.io/
 - GitHub: https://github.com/alexisfilosofia
